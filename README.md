@@ -1,2 +1,2 @@
 # everythingItalianCalculator
-EIC, una calcolatrice pensata per poter risolvere gran parte dei problemi che si presentano a uno studente dalla I° superiore fino alla fine dell'università.
+EIC, una calcolatrice pensata per poter risolvere gran parte dei problemi che si presentano a uno studente dalla I° superiore fino alla fine dell'università. La calcolatrice si basa sul percorso di studi di un istituto tecnico tecnologico per poi proseguire con ingegneria informatica / scienze informatiche. Sarà poi interessante trovare ulteriori persone che condividano il progetto per farlo per gli altri corsi.
